@@ -1,6 +1,4 @@
-# Data-Cleaning-Visualization.
-Data Cleaning and Visualization
-
+# Data-Cleaning-Visualization
 Project Overview
 
 This project focuses on cleaning raw datasets, handling data preprocessing, and performing data visualization using Python.
